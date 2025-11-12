@@ -40,27 +40,27 @@ const SignUp = () => {
                         </ul>
                     </div>
                 </div>
-            </nav> <div style={{ height:"auto", width:"100%", display:"flex", justifyContent:"center", alignItems:"center" , flexDirection:"column"}}> 
+            </nav> <div style={{ height: "auto", width: "100%", display: "flex", justifyContent: "center", alignItems: "center", flexDirection: "column" }}>
 
-            
-            <h1 className="veg-h mr f1" style={{marginBottom:"-10px"}}>SignUp</h1>
-            <form className="f2 login-form signup" onSubmit={handleSignUp} autoComplete="off" >
-                <div className="mb-3">
-                    <label className="form-label">Full Name</label>
-                    <input type="text" name="name" onChange={(e) => setName(e.target.value)} className="form-control brd pass-len" autoComplete="false" required />
-                </div>
-                <div className="mb-3">
-                    <label className="form-label">Email address</label>
-                    <input type="email" name="email" onChange={(e) => setEmail(e.target.value)} className="form-control brd pass-len" autoComplete="false" required />
-                </div>
-                <div className="mb-3">
-                    <label className="form-label">Password</label>
-                    <input type="text" name="password" onChange={(e) => setPassword(e.target.value)} className="form-control brd pass-len" autoComplete="false" required />
-                </div>
-                <button type="submit" className="btn-signup">SignUp</button><br /><br />
-                <div className='clr'>Already have Account..!!</div>
-                <Link to="/Login" type="submit" className="btn btn-login">Login</Link>
-            </form>
+
+                <h3  style={{ marginBottom: "-10px", textAlign: 'center' }}>SignUp</h3>
+                <form className="f2 login-form signup" onSubmit={handleSignUp} autoComplete="off" style={{ height: 'auto' }}>
+                    <div className="mb-3">
+                        <label className="form-label">Full Name</label>
+                        <input type="text" name="name" onChange={(e) => setName(e.target.value)} className="form-control brd pass-len" autoComplete="false" required />
+                    </div>
+                    <div className="mb-3">
+                        <label className="form-label">Email address</label>
+                        <input type="email" name="email" onChange={(e) => setEmail(e.target.value)} className="form-control brd pass-len" autoComplete="false" required />
+                    </div>
+                    <div className="mb-3">
+                        <label className="form-label">Password</label>
+                        <input type="text" name="password" onChange={(e) => setPassword(e.target.value)} className="form-control brd pass-len" autoComplete="false" required />
+                    </div>
+                    <button type="submit" className="btn-signup">SignUp</button><br /><br />
+                    <div className='clr'>Already have Account..!!</div>
+                    <Link style={{ marginTop: '12px', marginBottom: '16px' }} to="/Login" type="submit" className="btn btn-login">Login</Link>
+                </form>
             </div>
         </>
     )

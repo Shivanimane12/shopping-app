@@ -209,11 +209,34 @@ const TopOffer = () => {
                     {f?.description}
                   </p>
                   <p className="card-text card-data">₹ {f.price}</p>
-                  <button onClick={() => dispatch(addToCart(f))} type="button" className="mobileAddToCartBtn">Add to Cart</button>
-                  <button type="button" className=" mobileBuyNowBtn" onClick={() => {
-                    setOpenPopUp(true)
-                    setSelectedProduct(f)
-                  }} >Buy Now</button>
+                  <div
+                    className="btn-row"
+                    style={{
+                      display: 'flex',
+                      justifyContent: 'space-between',
+                      gap: '12px',
+                      marginTop: '16px',
+                    }}
+                  >
+                    <button
+                      onClick={() => dispatch(addToCart(f))}
+                      type="button"
+                      className="app-btn btn-cart"
+                    >
+                      🛒 Add to Cart
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setOpenPopUp(true)
+                        setSelectedProduct(f)
+                      }}
+                      className="app-btn btn-buy"
+                    >
+                      ⚡ Buy Now
+                    </button>
+                  </div>
                 </div>
               </div>
 
@@ -246,11 +269,34 @@ const TopOffer = () => {
                     {f?.description}
                   </p>
                   <p className="card-text card-data">₹ {f.price}</p>
-                  <button onClick={() => dispatch(addToCart(f))} type="button" className="mobileAddToCartBtn">Add to Cart</button>
-                  <button type="button" className=" mobileBuyNowBtn" onClick={() => {
-                    setOpenPopUp(true)
-                    setSelectedProduct(f)
-                  }} >Buy Now</button>
+                  <div
+                    className="btn-row"
+                    style={{
+                      display: 'flex',
+                      justifyContent: 'space-between',
+                      gap: '12px',
+                      marginTop: '16px',
+                    }}
+                  >
+                    <button
+                      onClick={() => dispatch(addToCart(f))}
+                      type="button"
+                      className="app-btn btn-cart"
+                    >
+                      🛒 Add to Cart
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setOpenPopUp(true)
+                        setSelectedProduct(f)
+                      }}
+                      className="app-btn btn-buy"
+                    >
+                      ⚡ Buy Now
+                    </button>
+                  </div>
                 </div>
               </div>
 

@@ -130,7 +130,7 @@ const HomePage = () => {
                 <ul className='veg'>
                     {mobiles.map((f, index) => (
                         <li key={index} type='none' className='mr'>
-                            <div className="card" style={{ width: '18rem ', height: '300px' }} >
+                            <div className="card" style={{ width: '400px', height: '300px' }} >
                                 {/* style="width: 18rem;" */}
                                 {f.img1}
                             </div>
@@ -145,7 +145,7 @@ const HomePage = () => {
                 <ul className='veg'>
                     {Electronics.map((f, index) => (
                         <li key={index} type='none' className='mr'>
-                            <div className="card" style={{ width: '18rem ', height: '300px' }} >
+                            <div className="card" style={{ width: '400px ', height: '300px' }} >
                                 {/* style="width: 18rem;" */}
                                 {f.img1}
                             </div>

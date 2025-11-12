@@ -59,7 +59,7 @@ const DisplayMobile = () => {
                 <ul className='veg'>
                     {mobileData.map((f) => (
                         <li key={f._id} type='none' className='mr'>
-                            <div className="card" style={{ width: '18rem ', height: '450px' }} >
+                            <div className="card" style={{ width: '400px', height: '450px' }} >
                                 {/* style="width: 18rem;" */}
                                 <img src={f.img} alt="Error" width={'287px'} height={'270px'} />
                                 <div className="card-body">

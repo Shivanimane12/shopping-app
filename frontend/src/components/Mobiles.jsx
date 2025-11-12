@@ -215,7 +215,7 @@ const Mobiles = () => {
         <ul className='veg'>
           {data.map((f, index) => (
             <li key={index} type='none' className='mr'>
-              <div className="card" style={{ width: '18rem ', height: f?.description ? '500px' : 'auto' }} >
+              <div className="card" style={{ width: '400px', height: 'auto' }} >
                 {/* style="width: 18rem;" */}
                 {f.img1}
 
@@ -240,7 +240,7 @@ const Mobiles = () => {
                   </div>
                   <p style={{
                     display: '-webkit-box',
-                    WebkitLineClamp: 3,
+                    WebkitLineClamp: 1,
                     WebkitBoxOrient: 'vertical',
                     overflow: 'hidden',
                     textOverflow: 'ellipsis'
@@ -249,11 +249,43 @@ const Mobiles = () => {
                   </p>
 
                   <p className="card-text card-data">₹ {f.price}</p>
-                  <button onClick={() => dispatch(addToCart(f))} type="button" className="mobileAddToCartBtn">Add to Cart</button>
-                  <button type="button" className=" mobileBuyNowBtn" style={{ backgroundColor: 'red' }} onClick={() => {
-                    setOpenPopUp(true)
-                    setSelectedProduct(f)
-                  }} >Buy Now</button>
+                  {/* <div style={{ display: 'flex', justifyContent: 'space-between' }}>
+
+                    <button onClick={() => dispatch(addToCart(f))} type="button" className="mobileAddToCartBtn">Add to Cart</button>
+                    <button type="button" className=" mobileBuyNowBtn" style={{ backgroundColor: 'red' }} onClick={() => {
+                      setOpenPopUp(true)
+                      setSelectedProduct(f)
+                    }} >Buy Now</button>
+                  </div> */}
+                  <div
+                    className="btn-row"
+                    style={{
+                      display: 'flex',
+                      justifyContent: 'space-between',
+                      gap: '12px',
+                      marginTop: '16px',
+                    }}
+                  >
+                    <button
+                      onClick={() => dispatch(addToCart(f))}
+                      type="button"
+                      className="app-btn btn-cart"
+                    >
+                      🛒 Add to Cart
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setOpenPopUp(true);
+                        setSelectedProduct(f);
+                      }}
+                      className="app-btn btn-buy"
+                    >
+                      ⚡ Buy Now
+                    </button>
+                  </div>
+
                 </div>
               </div>
 
@@ -268,7 +300,7 @@ const Mobiles = () => {
         <ul className='veg'>
           {mobileData.map((f, index) => (
             <li key={index} type='none' className='mr'>
-              <div className="card" style={{ width: '18rem ', height: f?.description ? '500px' : 'auto' }} >
+              <div className="card" style={{ width: '400px ', height: 'auto' }} >
                 {/* style="width: 18rem;" */}
                 <img src={f.img} alt="Error" width={'288px'} height={'270px'} />
 
@@ -278,7 +310,7 @@ const Mobiles = () => {
                   </svg></h6>
                   <p style={{
                     display: '-webkit-box',
-                    WebkitLineClamp: 3,
+                    WebkitLineClamp: 1,
                     WebkitBoxOrient: 'vertical',
                     overflow: 'hidden',
                     textOverflow: 'ellipsis'
@@ -286,11 +318,40 @@ const Mobiles = () => {
                     {f?.description}
                   </p>
                   <p className="card-text card-data">₹ {f.price}</p>
-                  <button onClick={() => dispatch(addToCart(f))} type="button" className="mobileAddToCartBtn">Add to Cart</button>
+                  {/* <button onClick={() => dispatch(addToCart(f))} type="button" className="mobileAddToCartBtn">Add to Cart</button>
                   <button type="button" className=" mobileBuyNowBtn" style={{ backgroundColor: 'red' }} onClick={() => {
                     setOpenPopUp(true)
                     setSelectedProduct(f)
-                  }} >Buy Now</button>
+                  }} >Buy Now</button> */}
+                  <div
+                    className="btn-row"
+                    style={{
+                      display: 'flex',
+                      justifyContent: 'space-between',
+                      gap: '12px',
+                      marginTop: '16px',
+                    }}
+                  >
+                    <button
+                      onClick={() => dispatch(addToCart(f))}
+                      type="button"
+                      className="app-btn btn-cart"
+                    >
+                      🛒 Add to Cart
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setOpenPopUp(true);
+                        setSelectedProduct(f);
+                      }}
+                      className="app-btn btn-buy"
+                    >
+                      ⚡ Buy Now
+                    </button>
+                  </div>
+
                 </div>
               </div>
 
@@ -305,7 +366,7 @@ const Mobiles = () => {
         <ul className='veg'>
           {filterData.map((f, index) => (
             <li key={index} type='none' className='mr'>
-              <div className="card" style={{ width: '18rem ', height: f?.description ? '500px' : 'auto' }} >
+              <div className="card" style={{ width: '400px ', height: 'auto' }} >
                 {/* style="width: 18rem;" */}
                 {f.img1}
 
@@ -323,11 +384,35 @@ const Mobiles = () => {
                     {f?.description}
                   </p>
                   <p className="card-text card-data">₹ {f.price}</p>
-                  <button onClick={() => dispatch(addToCart(f))} type="button" className="mobileAddToCartBtn">Add to Cart</button>
-                  <button type="button" className=" mobileBuyNowBtn" style={{}} onClick={() => {
-                    setOpenPopUp(true)
-                    setSelectedProduct(f)
-                  }} >Buy Now</button>
+                  <div
+                    className="btn-row"
+                    style={{
+                      display: 'flex',
+                      justifyContent: 'space-between',
+                      gap: '12px',
+                      marginTop: '16px',
+                    }}
+                  >
+                    <button
+                      onClick={() => dispatch(addToCart(f))}
+                      type="button"
+                      className="app-btn btn-cart"
+                    >
+                      🛒 Add to Cart
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setOpenPopUp(true);
+                        setSelectedProduct(f);
+                      }}
+                      className="app-btn btn-buy"
+                    >
+                      ⚡ Buy Now
+                    </button>
+                  </div>
+
                 </div>
               </div>
 
